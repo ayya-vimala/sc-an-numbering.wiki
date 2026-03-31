@@ -2,8 +2,8 @@
 
 | Suttaplex Number | Nya Number| Content corresponds on SC to | Procedure |
 | :---- | :---- | :---- | :---- |
-| AN1.1-10 | 1.1-10 | straightforward | just debake |
-| AN1.11-20 | 1.11-20 | straightforward | just debake |
+| AN1.1-10 | 1.1-10 | AN1.1-10 | just debake |
+| AN1.11-20 | 1.11-20 | AN1.11-20 | just debake |
 | AN1.21-30 | 1.21-30 |  |  |
 |  | SC1 | 21 | AN1.21 |
 |  | SC2 | 22 | AN1.22 |
