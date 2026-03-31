@@ -1,6 +1,6 @@
 # AN1
 
-| suttaplex number | Nya number| content corresponds on SC to | procedure |
+| Suttaplex Number | Nya Number| Content corresponds on SC to | Procedure |
 | :---- | :---- | :---- | :---- |
 | AN1.1-10 | 1.1-10 | straightforward | straightforward |
 | AN1.11-20 | 1.11-20 | straightforward | straightforward |
