@@ -2,8 +2,8 @@
 
 | Suttaplex Number | Nya Number| Content corresponds on SC to | Procedure |
 | :---- | :---- | :---- | :---- |
-| AN1.1-10 | 1.1-10 | straightforward | straightforward |
-| AN1.11-20 | 1.11-20 | straightforward | straightforward |
+| AN1.1-10 | 1.1-10 | straightforward | just debake |
+| AN1.11-20 | 1.11-20 | straightforward | just debake |
 | AN1.21-30 | 1.21-30 |  |  |
 |  | SC1 | 21 | AN1.21 |
 |  | SC2 | 22 | AN1.22 |
@@ -15,7 +15,13 @@
 | AN1.31-40 | 1.31-40 |  |  |
 |  | SC1 | literally AN1.39, and at the same time is meant to be a synopsis of 31, 33, 35, 37, 39 (the latter one being a combination of the four previous ones) | either attribute text to 31 to  have it at the beginning of the page, or to 39 to have it at the place with the literal correspondence; for the rest say: "Siehe …" |
 |  | SC2 | literally AN1.40, and at the same time is meant to be a synopsis of 32, 34, 36, 38, 40 (the latter one being a combination of the four previous ones) | either attribute text to 32 to  have it at the beginning of the page, or to 40 to have it at the place with the literal correspondence; for the rest say: "Siehe …" |
-| AN1.41-50 |  |  |  |
+| AN1.41-50 | 1.41-50 |  |  |
+|  | 1.41-42 | 1.41-42 | just debake |
+|  | 1.43-44 | 1.43-44 | just debake |
+|  | 1.45-46 | 1.45-46 | just debake |
+|  | 1.47 | 1.47 | AN1.47 |
+|  | 1.48 | 1.48 | AN1.48 |
+|  | 1.49-50 | 1.49-50 | just debake |
 | AN1.51-60 |  |  |  |
 | AN1.61-70 |  |  |  |
 | AN1.71-81 |  |  |  |
