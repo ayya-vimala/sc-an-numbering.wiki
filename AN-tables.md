@@ -13,8 +13,8 @@
 |  | SC6 | 29 | AN1.29 |
 |  | SC7 | 30 | AN1.30 |
 | AN1.31-40 | 1.31-40 |  |  |
-|  | SC1 | literally AN1.39, and at the same time is meant to be a synopsis of 31, 33, 35, 37, 39 (the latter one being a combination of the four previous ones) | either attribute text to 31 to  have it at the beginning of the page, or to 39 to have it at the place with the literal correspondence |
-|  | SC2 | literally AN1.40, and at the same time is meant to be a synopsis of 32, 34, 36, 38, 40 (the latter one being a combination of the four previous ones) | either attribute text to 32 to  have it at the beginning of the page, or to 40 to have it at the place with the literal correspondence |
+|  | SC1 | literally AN1.39, and at the same time is meant to be a synopsis of 31, 33, 35, 37, 39 (the latter one being a combination of the four previous ones) | either attribute text to 31 to  have it at the beginning of the page, or to 39 to have it at the place with the literal correspondence; for the rest say: "Siehe …" |
+|  | SC2 | literally AN1.40, and at the same time is meant to be a synopsis of 32, 34, 36, 38, 40 (the latter one being a combination of the four previous ones) | either attribute text to 32 to  have it at the beginning of the page, or to 40 to have it at the place with the literal correspondence; for the rest say: "Siehe …" |
 | AN1.41-50 |  |  |  |
 | AN1.51-60 |  |  |  |
 | AN1.61-70 |  |  |  |
