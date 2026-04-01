@@ -22,10 +22,24 @@
 |  | 1.47 | 1.47 | AN1.47 |
 |  | 1.48 | 1.48 | AN1.48 |
 |  | 1.49-50 | 1.49-50 | just debake |
-| AN1.51-60 |  |  |  |
-| AN1.61-70 |  |  |  |
-| AN1.71-81 |  |  |  |
-| AN1.82-97 |  |  |  |
+| AN1.51-60 | 1.51-60 | 1.51-57 |  |
+|  | 1.51-52 | 1.51-52 | just debake |
+|  | 1.53-55 | 1.53-55 | AN1.53; for 54 and 55 say "Siehe AN 1.53" |
+|  | 1.56-57 | 1.56-57 | just debake |
+| AN1.61-70 | 1.61-70 | 1.58-73 |  |
+|  | SC1 | 1.58 | AN1.58 |
+|  | SC2 | 1.59 | AN1.59 |
+|  | SC3 | AN1.60, 62, 64, 66, 68, 70, 72 | copy to AN1.51-60; keep in AN1.61-70; copy to AN71-81 |
+|  | SC4 | AN1.61, 63, 65, 67, 69, 71, 73 | keep in AN61-70, copy to AN71.81 |
+| AN1.71-81 | AN1.74-81 |  |  |
+|  | 1.74-75 | 1.74-75 | just debake |
+|  | 1.76-81 | 1.76-81 |  |
+|  | SC5 | AN1.76, 78, 80 | attribute text to AN1.76, for the rest say "Siehe AN 1.76" |
+|  | SC6 | AN1.77, 79, 81 | attribute text to AN1.77, for the rest say "Siehe AN 1.77" |
+|  | SC7 | end of AN1.81 | add at the end of AN1.81 |
+| AN1.82-97 | 1.82-97 | AN1.82-97 |  |
+|  | SC1 | AN1.82, 84, 86, 88, 90, 92, 94, 96 | attribute text to AN1.82, for the rest "Siehe …" |
+|  | SC2 | AN1.83, 85, 87, 89, 91, 93, 95, 97 | attribute text to AN1.83, for the rest "Siehe …" |
 | AN1.98-139 |  |  |  |
 | AN1.140-149 |  |  |  |
 | AN1.150-169 |  |  |  |
