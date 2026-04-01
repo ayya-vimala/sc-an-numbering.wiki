@@ -51,8 +51,18 @@
 |  | SC6 | AN1.115, 117, 119, 121, 123, 125, 127, 129 | attribute text to AN1.115; for the rest say "Siehe …" |
 |  | 1.130-139 | AN1.130-139 | attribute entire text to AN1.130; for the rest say "Siehe …" |
 | AN1.140-149 | 1.140-149 | AN1.140-149 | attribute text to AN1.140; for the rest say "Siehe …" |
-| AN1.150-169 |  |  |  |
-| AN1.170-187 |  |  |  |
+| AN1.150-169 | 1.150-169 | AN1.150-169 |  |
+|  | from "Diejenigen Mönche" to 1st paragraph of "SC1" | AN1-150-159 | attribute text to AN1.150; for the rest say "Siehe …" |
+|  | from "Diejenigen Mönche aber" to end of the page | AN1.160-169 | attribute text to AN1.160; for the rest say "Siehe …" |
+| AN1.170-187 | 1.170-187 | AN1.170-187 | just debake |
+|  | 1.170-186 | AN1.170-186 |  |
+|  | SC1 | AN1.170 |  |
+|  | SC2 | AN1.171 |  |
+|  | SC3 | AN1.172 |  |
+|  | SC4 | AN1.173 |  |
+|  | SC5 | AN1.174 |  |
+|  | SC6 | AN1.175-186 |  |
+|  | 1.187 | AN1.187 |  |
 | AN1.188-197 |  |  |  |
 | AN1.198-208 |  |  |  |
 | AN1.209-218 |  |  |  |
