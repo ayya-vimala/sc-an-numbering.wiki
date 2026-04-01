@@ -43,7 +43,7 @@
 | AN1.98-139 | 1.98-139 | AN1.98-139 |  |
 |  | 1.98-113 | AN1.98-113 |  |
 |  | SC1 | AN1.98, 100, 102, 104, 106, 108, 112 | difficult to decide what to do here; perhaps attribute text of SC1 + SC2 to AN 1.98, and for the rest say "Siehe …" |
-|  | SC2 | AN1.110; maybe the order in Nya's manuscript was different than in the MS—I#ve compared with the printed edition, and it's the same as on SC |  |
+|  | SC2 | AN1.110; maybe the order in Nya's manuscript was different than in the MS—I've compared with the printed edition, and it's the same as on SC |  |
 |  | SC3 | AN1.99, 101, 103, 105, 107, 109, 113 | same here: attribute text of SC3 + SC4 to AN 1.99, and for the rest say "Siehe …" |
 |  | SC4 | AN1.111; same situation as at SC2 |  |
 |  | 1.114-129 | AN1.114-129 |  |
