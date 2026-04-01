@@ -40,8 +40,17 @@
 | AN1.82-97 | 1.82-97 | AN1.82-97 |  |
 |  | SC1 | AN1.82, 84, 86, 88, 90, 92, 94, 96 | attribute text to AN1.82; for the rest "Siehe …" |
 |  | SC2 | AN1.83, 85, 87, 89, 91, 93, 95, 97 | attribute text to AN1.83; for the rest "Siehe …" |
-| AN1.98-139 |  |  |  |
-| AN1.140-149 |  |  |  |
+| AN1.98-139 | 1.98-139 | AN1.98-139 |  |
+|  | 1.98-113 | AN1.98-113 |  |
+|  | SC1 | AN1.98, 100, 102, 104, 106, 108, 112 | difficult to decide what to do here; perhaps attribute text of SC1 + SC2 to AN 1.98, and for the rest say "Siehe …" |
+|  | SC2 | AN1.110 |  |
+|  | SC3 | AN1.99, 101, 103, 105, 107, 109, 113 | same here: attribute text of SC3 + SC4 to AN 1.99, and for the rest say "Siehe …" |
+|  | SC4 | AN1.111 |  |
+|  | 1.114-129 | AN1.114-129 |  |
+|  | SC5 | AN1.114, 116, 118, 120, 122, 124, 126, 128 | attribute text to AN1.114; for the rest say "Siehe …" |
+|  | SC6 | AN1.115, 117, 119, 121, 123, 125, 127, 129 | attribute text to AN1.115; for the rest say "Siehe …" |
+|  | 1.130-139 | AN1.130-139 | attribute entire text to AN1.130; for the rest say "Siehe …" |
+| AN1.140-149 | 1.140-149 | AN1.140-149 | attribute text to AN1.140; for the rest say "Siehe …" |
 | AN1.150-169 |  |  |  |
 | AN1.170-187 |  |  |  |
 | AN1.188-197 |  |  |  |
