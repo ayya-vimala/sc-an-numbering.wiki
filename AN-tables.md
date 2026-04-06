@@ -119,7 +119,7 @@
 | AN1.333-377 | 1.333-377 | AN1.333-377 |  |
 |  | SC1 | 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347 |  |
 |  | SC2 | 348-350, 351-353 (1st paragraph), 354-356, 357-359 (2nd par), 360-362, 363-365, 366-368, 369-371, 372-374, 375-377 (3rd par) |  |
-| AN1.378-393 |  |  |  |
+| AN1.378-393 | 1.378-393 | AN1.378-393 | again missing numbers in segmented translations, see https://discourse.suttacentral.net/t/suttacentral-bug-reports/27763/318?u=sabbamitta |
 | AN1.394-574 |  |  |  |
 | AN1.575-615 |  |  |  |
 | AN1.616-627 |  |  |  |
