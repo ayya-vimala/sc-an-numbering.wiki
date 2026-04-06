@@ -63,20 +63,62 @@
 |  | SC5 | AN1.174 |  |
 |  | SC6 | AN1.175-186 |  |
 |  | 1.187 | AN1.187 |  |
-| AN1.188-197 |  |  |  |
-| AN1.198-208 |  |  |  |
-| AN1.209-218 |  |  |  |
-| AN1.219-234 |  |  |  |
-| AN1.235-247 |  |  |  |
-| AN1.248-257 |  |  |  |
-| AN1.258-267 |  |  |  |
-| AN1.268-277 |  |  |  |
-| AN1.278-286 |  |  |  |
-| AN1.287-295 |  |  |  |
-| AN1.296-305 |  |  |  |
-| AN1.306-315 |  |  |  |
-| AN1.316-332 |  |  |  |
-| AN1.333-377 |  |  |  |
+| AN1.188-197 | 1.188-197 |  | For the suttas on foremost disciples (AN1.188-267), no sutta numbers are shown in segmented translations; see here: https://discourse.suttacentral.net/t/suttacentral-bug-reports/27763/313?u=sabbamitta; perhaps just leave them as they are for the time being |
+| AN1.198-208 | 1.198-208 |  | s. AN1.188-197 |
+| AN1.209-218 | 1.209-218 |  | s. AN1.188-197 |
+| AN1.219-234 | 1.219-234 |  | s. AN1.188-197 |
+| AN1.235-247 | 1.235-247 |  | s. AN1.188-197 |
+| AN1.248-257 | 1.248-257 |  | s. AN1.188-197 |
+| AN1.258-267 | 1.258-267 |  | s. AN1.188-197 |
+| AN1.268-277 | 1.268-277 | AN1.268-278 | debake ~~and copy the last paragraph (SC7) to the next file AN1.278-286~~ (is already there) |
+|  | SC1 | AN1.268 |  |
+|  | SC2 | 269 |  |
+|  | SC3 | 270 |  |
+|  | SC4-5 | 271, 272, 273, 274, 275 |  |
+|  | SC6 | 276 |  |
+|  | SC7 | 277-278 |  |
+| AN1.278-286 | 1.278-286 | 1.277-286 | debake |
+|  | SC7 | 277-278 |  |
+|  | SC8-9 | 279, 280, 281-283 |  |
+|  | SC10 | 284, 285-286 |  |
+| AN1.287-295 | 1.287-295 | AN1.287- |  |
+|  | SC11 | 287, 288-289, 290, 291-292 | split paragraph after "Wohl aber ist es möglich, daß ihm eine erwünschte, erfreuliche, angenehme Frucht zuteil wird"; first part corresponds to 287 and 288-289, second part to 290 and 291-292 |
+|  | SC12 | 293, 294-295 |  |
+| AN1.296-305 | 1.296-305 |  |  |
+|  | SC1 | 296, 297-305 |  |
+| AN1.306-315 | 1.306-315 |  |  |
+|  | 1.306-313 | AN1.306, 307, 308, 309, 310, 311, 312, 313 | debake |
+|  | SC1 | 306 |  |
+|  | SC2 | 307 |  |
+|  | SC3 | 308 |  |
+|  | SC4 | 309 |  |
+|  | SC5 | 310 |  |
+|  | SC6 | 311 |  |
+|  | SC7 | 312 |  |
+|  | SC8 | 313 |  |
+|  | 1.314-315 | AN1.314, 315 | debake |
+|  | SC9-10 | 314 |  |
+|  | SC11-12 | 315 |  |
+| AN1.316-332 | 1.316-332 | AN1.316-332 | debake |
+|  | 1.316-318 | 316, 317, 318 |  |
+|  | SC1 | 316 |  |
+|  | SC2 | 317 |  |
+|  | SC3 | 318 |  |
+|  | 1.319 = SC4-5 | 319 |  |
+|  | 1.320-327 | AN1.320, 321, 322, 323, 324, 325, 326, 327 |  |
+|  | SC6 | 320 |  |
+|  | SC7 | 321 |  |
+|  | SC8 | 322 |  |
+|  | SC9 | 323 |  |
+|  | SC10 | 324 |  |
+|  | SC11 | 325 |  |
+|  | SC12 | 326 |  |
+|  | SC13 | 327 |  |
+|  | 1.328-329 | AN1.328, 329-332 | there's a numbering mistake in the segmented translation, see https://discourse.suttacentral.net/t/suttacentral-bug-reports/27763/317?u=sabbamitta |
+|  | SC14 | AN1.328, 329-332 |  |
+| AN1.333-377 | 1.333-377 | AN1.333-377 |  |
+|  | SC1 | 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347 |  |
+|  | SC2 | 348-350, 351-353 (1st paragraph), 354-356, 357-359 (2nd par), 360-362, 363-365, 366-368, 369-371, 372-374, 375-377 (3rd par) |  |
 | AN1.378-393 |  |  |  |
 | AN1.394-574 |  |  |  |
 | AN1.575-615 |  |  |  |
