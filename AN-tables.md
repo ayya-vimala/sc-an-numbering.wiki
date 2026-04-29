@@ -48,7 +48,7 @@
 |  | SC4 |  | AN1.111; same situation as at SC2 |  |
 |  | 1.114-129 |  | AN1.114-129 |  |
 |  | SC5 |  | AN1.114, 116, 118, 120, 122, 124, 126, 128 | attribute text to AN1.114; for the rest say "Siehe …" |
-|  | SC6 | AN1.115, 117, 119, 121, 123, 125, 127, 129 | attribute text to AN1.115; for the rest say "Siehe …" |
+|  | SC6 |  | AN1.115, 117, 119, 121, 123, 125, 127, 129 | attribute text to AN1.115; for the rest say "Siehe …" |
 |  | 1.130-139 |  | AN1.130-139 | attribute entire text to AN1.130; for the rest say "Siehe …" |
 | AN1.140-149 | 1.140-149 |  | AN1.140-149 | attribute text to AN1.140; for the rest say "Siehe …" |
 | AN1.150-169 | 1.150-169 |  | AN1.150-169 |  |
