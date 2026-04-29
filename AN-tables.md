@@ -2,9 +2,9 @@
 
 | Suttaplex Number | Nya Number SC| Nya number Manfred | Content corresponds on SC to | Procedure |
 | :---- | :---- | :---- | :---- | :---- |
-| AN1.1-10 | 1.1-10 |  | AN1.1-10 | just debake |
-| AN1.11-20 | 1.11-20 |  | AN1.11-20 | just debake |
-| AN1.21-30 | 1.21-30 |  |  |  |
+| AN1.1-10 | 1.1-10 | AN 1.1 | AN1.1-10 | just debake |
+| AN1.11-20 | 1.11-20 | AN 1.2 | AN1.11-20 | just debake |
+| AN1.21-30 | 1.21-30 | AN 1.3 |  |  |
 |  | SC1 |  | 21 | AN1.21 |
 |  | SC2 |  | 22 | AN1.22 |
 |  | SC3 |  | 23 | AN1.23 |
@@ -12,16 +12,16 @@
 |  | SC5 |  | 26, 28 | AN1.26; for 28 say: "Siehe AN1.26" |
 |  | SC6 |  | 29 | AN1.29 |
 |  | SC7 |  | 30 | AN1.30 |
-| AN1.31-40 | 1.31-40 |  |  |  |
+| AN1.31-40 | 1.31-40 | AN 1.4 |  |  |
 |  | SC1 |  | literally AN1.39, and at the same time is meant to be a synopsis of 31, 33, 35, 37, 39 (the latter one being a combination of the four previous ones) | either attribute text to 31 to  have it at the beginning of the page, or to 39 to have it at the place with the literal correspondence; for the rest say: "Siehe …" |
 |  | SC2 |  | literally AN1.40, and at the same time is meant to be a synopsis of 32, 34, 36, 38, 40 (the latter one being a combination of the four previous ones) | either attribute text to 32 to  have it at the beginning of the page, or to 40 to have it at the place with the literal correspondence; for the rest say: "Siehe …" |
 | AN1.41-50 | 1.41-50 |  |  |  |
-|  | 1.41-42 |  | 1.41-42 | just debake |
-|  | 1.43-44 |  | 1.43-44 | just debake |
-|  | 1.45-46 |  | 1.45-46 | just debake |
-|  | 1.47 |  | 1.47 | AN1.47 |
-|  | 1.48 |  | 1.48 | AN1.48 |
-|  | 1.49-50 |  | 1.49-50 | just debake |
+|  | 1.41-42 | AN 1.5 | 1.41-42 | just debake |
+|  | 1.43-44 | AN 1.6 | 1.43-44 | just debake |
+|  | 1.45-46 | AN 1.7 | 1.45-46 | just debake |
+|  | 1.47 | AN 1.8 | 1.47 | AN1.47 |
+|  | 1.48 | AN 1.9 | 1.48 | AN1.48 |
+|  | 1.49-50 | AN 1.10 | 1.49-50 | just debake |
 | AN1.51-60 | 1.51-60 |  | 1.51-57 |  |
 |  | 1.51-52 |  | 1.51-52 | just debake |
 |  | 1.53-55 |  | 1.53-55 | AN1.53; for 54 and 55 say "Siehe AN 1.53" |
