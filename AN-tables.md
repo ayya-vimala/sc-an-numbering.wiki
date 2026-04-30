@@ -42,7 +42,7 @@
 |  | SC2 |  | AN1.83, 85, 87, 89, 91, 93, 95, 97 | attribute text to AN1.83; for the rest "Siehe …" |
 | AN1.98-139 | 1.98-139 |  | AN1.98-139 |  |
 |  | 1.98-113 | AN 1.18 | AN1.98-113 |  |
-|  | SC1 |  | AN1.98, 100, 102, 104, 106, 108, 112 | difficult to decide what to do here; perhaps attribute text of SC1 + SC2 to AN 1.98, and for the rest say "Siehe …" |
+|  | SC1 |  | AN1.98, 100, 102, 104, 106, 108, 112 | difficult to decide what to do here; perhaps attribute text of SC1 + SC2 to AN 1.98, and for the rest say "Siehe …". NOTE Vimala: In the SC version there is 98-101 individually. Then there is one 102-109. Same further down 118-128 and 132-139 |
 |  | SC2 |  | AN1.110; maybe the order in Nya's manuscript was different than in the MS—I've compared with the printed edition, and it's the same as on SC |  |
 |  | SC3 |  | AN1.99, 101, 103, 105, 107, 109, 113 | same here: attribute text of SC3 + SC4 to AN 1.99, and for the rest say "Siehe …" |
 |  | SC4 |  | AN1.111; same situation as at SC2 |  |
